@@ -9,3 +9,7 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 Route::get('/students', [StudentController::class, 'list']);
+Route::post('add', [StudentController::class, 'addStudent']);
+Route::put('update', [StudentController::class, 'updateStudent']);
+Route::delete('delete-student/{id}', [StudentController::class, 'deleteStudent']);
+Route::get('search-student/{name}', [StudentController::class, 'searchStudent']);
